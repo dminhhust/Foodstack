@@ -1,0 +1,93 @@
+id,osm_id,name,address,latitude,longitude,cuisine,price_level,rating,review_count,sentiment_score,rank_score,source,updated_at
+1,11254919076,Bún Ốc Chuối Đậu Bách Khoa,"Phố Tạ Quang Bửu, Bách Khoa, Hai Bà Trưng, Hà Nội",21.005957,105.845838,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+2,11830396516,Nhà Ăn Sinh Viên Quốc Tế HUST,"Đại học Bách Khoa Hà Nội, Phố Tạ Quang Bửu, Hai Bà Trưng, Hà Nội",21.005433,105.846409,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+3,11186157294,Nhà Hàng Hải Yến Bách Khoa,"1 Đại Cồ Việt, Bách Khoa, Hai Bà Trưng, Hà Nội",21.00487,105.842522,seafood,2,,,,,osm,2026-04-18 19:02:12+00:00
+4,1219506439,Căng Tin B5-9 HUST,"Đại học Bách Khoa Hà Nội, Phố Tạ Quang Bửu, Hai Bà Trưng, Hà Nội",21.00624,105.84712,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+5,824889327,Nhà Ăn A1-5 HUST,"Phố Tạ Quang Bửu, Bách Khoa, Hai Bà Trưng, Hà Nội",21.004387,105.8476,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+6,708550660,Kombo,"Phố Trần Đại Nghĩa, Bách Khoa, Hai Bà Trưng, Hà Nội",21.00219,105.844616,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+7,6658017286,ToCoToCo,"Phố Trần Đại Nghĩa, Đồng Tâm, Hai Bà Trưng, Hà Nội",21.001054,105.845216,"drinks, dessert",1,,,,,osm,2026-04-18 19:02:12+00:00
+8,11015659150,Bánh Tráng Phú Cường,"Phố Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.009213,105.848924,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+9,1214358075,Bò Tơ Quán Mộc,"Phố Hoa Lư, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010181,105.84767,"hotpot, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+10,1040765169,Nhà Hàng Hoa Sen 3,"96 Phố Vọng, Đồng Tâm, Hai Bà Trưng, Hà Nội",21.007725,105.83925,vietnamese,2,,,,,osm,2026-04-18 19:02:12+00:00
+11,11672848992,Midori House,"Phố Lê Đại Hành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.0098,105.850116,"salad, healthy",2,,,,,osm,2026-04-18 19:02:12+00:00
+12,11659995710,Taipei Express,"Phố Lê Đại Hành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010348,105.849675,"chinese, taiwanese",2,,,,,osm,2026-04-18 19:02:12+00:00
+13,11662204175,Bún Bung,"Phố Thái Phiên, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010507,105.849652,"noodle, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+14,11685045538,Bún Ốc Chúc Thúy,"Phố Mai Hắc Đế, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.009498,105.850857,"noodle, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+15,904729857,Bít Tết Thuần Việt,"Phố Lê Đại Hành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.01165,105.848322,"steak_house, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+16,11164095942,Thai Express,"Phố Lê Đại Hành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010943,105.849603,thai,2,,,,,osm,2026-04-18 19:02:12+00:00
+17,12098955278,The Ramen Mafia,"Phố Mai Hắc Đế, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010105,105.850639,"japanese, ramen",2,,,,,osm,2026-04-18 19:02:12+00:00
+18,904729846,Cơm Tấm Ốc Sài Gòn,"Phố Đoàn Trần Nghiệp, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011758,105.848394,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+19,12098955284,Dookki,"Phố Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011228,105.849383,"korean, hotpot",2,,,,,osm,2026-04-18 19:02:12+00:00
+20,12098955283,Kichi-Kichi,"Phố Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011253,105.84963,"hotpot, buffet",2,,,,,osm,2026-04-18 19:02:12+00:00
+21,4090297904,Pizza Hut Bà Triệu,"Phố Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011391,105.849281,"pizza, italian",2,,,,,osm,2026-04-18 19:02:12+00:00
+22,11697674115,Nhà Hàng Tuấn Hải,"Phố Mai Hắc Đế, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.010351,105.850888,"seafood, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+23,9961849558,Le Monde Steak,"Phố Lê Đại Hành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011436,105.849684,"steak_house, western",3,,,,,osm,2026-04-18 19:02:12+00:00
+24,11697674110,Hao Chi - Dimsum Taipei,"Phố Thái Phiên, Phố Huế, Hai Bà Trưng, Hà Nội",21.01039,105.85119,"chinese, dimsum",2,,,,,osm,2026-04-18 19:02:12+00:00
+25,11697674105,Phở Gà Ta,"Phố Huế, Phố Huế, Hai Bà Trưng, Hà Nội",21.010364,105.851436,"noodle, pho, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+26,12117241051,Bếp Thái Koh Yam,"Ngõ Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.012437,105.848779,thai,2,,,,,osm,2026-04-18 19:02:12+00:00
+27,12098955280,Pizza 4P's Lê Đại Hành,"Phố Mai Hắc Đế, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.011403,105.850716,"pizza, italian",3,,,,,osm,2026-04-18 19:02:12+00:00
+28,11476192647,Tokyo Tan-Tan,"Phố Bùi Thị Xuân, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012132,105.849686,"japanese, ramen",2,,,,,osm,2026-04-18 19:02:12+00:00
+29,1246805135,Sumo BBQ Tô Hiến Thành,"Phố Tô Hiến Thành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.013107,105.847896,"barbecue, korean, japanese",3,,,,,osm,2026-04-18 19:02:12+00:00
+30,11591201351,Bún Chả Quê,"Ngõ Bà Triệu, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.013059,105.848153,"noodle, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+31,5088092923,Nhà Hàng Chay Liên Hoa,"Phố Tô Hiến Thành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.013572,105.846735,"vegetarian, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+32,11462471439,Bánh Canh Ghẹ Mama's No.1,"Phố Đoàn Trần Nghiệp, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.011959,105.850083,"noodle, seafood, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+33,1234867618,1919 Cuisine,"Phố Bùi Thị Xuân, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012171,105.849996,"vietnamese, fusion",2,,,,,osm,2026-04-18 19:02:12+00:00
+34,11462471453,Chân Cánh Gà Rang Muối,"Phố Triệu Việt Vương, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012642,105.850261,"chicken, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+35,11482387990,Phở Hương,"Phố Tô Hiến Thành, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.013293,105.849647,"noodle, pho, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+36,11697674106,Bò Nhúng Dấm,"Phố Thái Phiên, Phố Huế, Hai Bà Trưng, Hà Nội",21.010407,105.851454,"hotpot, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+37,11468718378,Bánh Cuốn Nóng 101 Bà Triệu,"Phố Triệu Việt Vương, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012338,105.850518,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+38,1235442351,Umemi Ramen,"Phố Mai Hắc Đế, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012535,105.850857,"japanese, ramen",2,,,,,osm,2026-04-18 19:02:12+00:00
+39,11468718410,Bún Ngon,"Phố Triệu Việt Vương, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012543,105.850516,"noodle, vietnamese",1,,,,,osm,2026-04-18 19:02:12+00:00
+40,11470110667,Cơm Tấm Tỷ Đô,"Phố Triệu Việt Vương, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012655,105.850582,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+41,11482387942,Cơm 140 Bùi Thị Xuân,"140 Phố Bùi Thị Xuân, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.012482,105.849711,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+42,6385048425,Phat Ky,"Phố Tô Hiến Thành, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.013253,105.848579,"vietnamese, noodle",1,,,,,osm,2026-04-18 19:02:12+00:00
+43,11101248744,Quán Thịt Chó Ngõ 229 Phố Vọng,"229 Phố Vọng, Đồng Tâm, Hai Bà Trưng, Hà Nội",20.995898,105.844078,"vietnamese, regional",1,,,,,osm,2026-04-18 19:02:12+00:00
+44,7612528482,Nhà Hàng San Hô Đỏ,"Phố Lương Định Của, Kim Liên, Đống Đa, Hà Nội",21.006299,105.83506,"seafood, vietnamese",2,,,,,osm,2026-04-18 19:02:12+00:00
+45,11217641981,Gogi House Kim Liên,"Phố Phạm Ngọc Thạch, Kim Liên, Đống Đa, Hà Nội",21.010129,105.836301,"korean, grill",2,,,,,osm,2026-04-18 19:02:12+00:00
+46,5662890235,Quán Vịt Phúc Trần Đại Nghĩa,"Phố Trần Đại Nghĩa, Đồng Tâm, Hai Bà Trưng, Hà Nội",20.996802,105.846038,"vietnamese, regional",1,,,,,osm,2026-04-18 19:02:12+00:00
+47,3684899299,Quán Thị Mẹt,"Trần Đại Nghĩa, Đồng Tâm, Hai Bà Trưng, Hà Nội",20.996978,105.845967,vietnamese,1,,,,,osm,2026-04-18 19:02:12+00:00
+48,,Bún Chả Hương Liên,"24 Lê Văn Hưu, Phan Chu Trinh, Hoàn Kiếm, Hà Nội",21.019528,105.852714,"noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+49,,Phở Thìn Bờ Hồ,"61 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",21.0296,105.8522,"pho, noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+50,,Phở Lý Quốc Sư,"10 Lý Quốc Sư, Hoàn Kiếm, Hà Nội",21.0321,105.8485,"pho, noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+51,,Bún Đậu Mắm Tôm Cầu Gỗ,"2 Cầu Gỗ, Hoàn Kiếm, Hà Nội",21.0309,105.8512,vietnamese,1,,,,,manual,2026-04-18 19:02:12+00:00
+52,,Lã Vọng Restaurant,"Phố Kim Mã, Ba Đình, Hà Nội",21.0342,105.8338,"vietnamese, seafood",3,,,,,manual,2026-04-18 19:02:12+00:00
+53,,Bún Bò Huế Dì Bê,"74 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội",21.0221,105.8472,"noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+54,,Cơm Rang Rang Đông Hải,"120 Phố Vọng, Đồng Tâm, Hai Bà Trưng, Hà Nội",20.9933,105.8439,"vietnamese, fried_rice",1,,,,,manual,2026-04-18 19:02:12+00:00
+55,,Quán Bà Già - Xôi Xéo,"35 Nguyễn Hữu Huân, Hoàn Kiếm, Hà Nội",21.0336,105.8528,"vietnamese, sticky_rice",1,,,,,manual,2026-04-18 19:02:12+00:00
+56,,Bánh Mì 25,"25 Hàng Cá, Hoàn Kiếm, Hà Nội",21.0343,105.8506,"vietnamese, sandwich",1,,,,,manual,2026-04-18 19:02:12+00:00
+57,,Highlands Coffee Đại Cồ Việt,"195 Đại Cồ Việt, Lê Đại Hành, Hai Bà Trưng, Hà Nội",21.0068,105.8404,"cafe, coffee, drinks",2,,,,,manual,2026-04-18 19:02:12+00:00
+58,,The Coffee House Trần Đại Nghĩa,"1 Trần Đại Nghĩa, Bách Khoa, Hai Bà Trưng, Hà Nội",21.0017,105.8438,"cafe, coffee, drinks",2,,,,,manual,2026-04-18 19:02:12+00:00
+59,,Phúc Long Phố Huế,"135 Phố Huế, Nguyễn Du, Hai Bà Trưng, Hà Nội",21.0155,105.8519,"cafe, drinks, tea",2,,,,,manual,2026-04-18 19:02:12+00:00
+60,,Gà Rán KFC Đại Cồ Việt,"187 Đại Cồ Việt, Bách Khoa, Hai Bà Trưng, Hà Nội",21.0071,105.8401,"fast_food, chicken",2,,,,,manual,2026-04-18 19:02:12+00:00
+61,,Chả Cá Lã Vọng,"14 Chả Cá, Hoàn Kiếm, Hà Nội",21.0345,105.8472,"seafood, vietnamese",2,,,,,manual,2026-04-18 19:02:12+00:00
+62,,Nhà Hàng Ngon,"18 Phan Bội Châu, Hoàn Kiếm, Hà Nội",21.0236,105.8435,"vietnamese, buffet",2,,,,,manual,2026-04-18 19:02:12+00:00
+63,,Cục Gạch Quán,"10 Đặng Tất, Hai Bà Trưng, Hà Nội",21.0247,105.8543,vietnamese,3,,,,,manual,2026-04-18 19:02:12+00:00
+64,,Manzi Art Space & Café,"14 Phan Huy Ích, Ba Đình, Hà Nội",21.0374,105.8361,"cafe, vietnamese, fusion",3,,,,,manual,2026-04-18 19:02:12+00:00
+65,,Xôi Yến Phủ Doãn,"35 Phủ Doãn, Hoàn Kiếm, Hà Nội",21.0301,105.8465,"vietnamese, sticky_rice",1,,,,,manual,2026-04-18 19:02:12+00:00
+66,,Bún Chả Obama Hương Liên (chi nhánh 2),"19 Đội Cấn, Ba Đình, Hà Nội",21.0379,105.8381,"noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+67,,Dimsum Ha Long Bay Restaurant,"Phố Huế, Hai Bà Trưng, Hà Nội",21.0173,105.8514,"chinese, dimsum",2,,,,,manual,2026-04-18 19:02:12+00:00
+68,,McDonald's Đại Cồ Việt,"187 Đại Cồ Việt, Bách Khoa, Hai Bà Trưng, Hà Nội",21.007,105.84,"fast_food, american",2,,,,,manual,2026-04-18 19:02:12+00:00
+69,,Quán Ăn Ngon Số 18,"79 Phan Kế Bính, Ba Đình, Hà Nội",21.0384,105.8317,vietnamese,2,,,,,manual,2026-04-18 19:02:12+00:00
+70,,Bún Riêu Cua Bà Thơi,"Ngõ 209 Đội Cấn, Ba Đình, Hà Nội",21.0402,105.8309,"noodle, vietnamese",1,,,,,manual,2026-04-18 19:02:12+00:00
+71,,Phở 81,"""Phố Trần Đại Nghĩa, Bách Khoa, Hai Bà Trưng, Hà Nội""",21.004140,105.845369,"pho, fried rice, vietnamese",,,,,,manual,2026-04-19T15:01:02.630242
+72,,Bún Bò Nhân Khôi,"""Phố Trần Đại Nghĩa, Bách Khoa, Hai Bà Trưng, Hà Nội""",21.004260,105.845524,"noodle, vietnamese",,,,,,manual,2026-04-19T15:04:33.402107
+73,,A15,Ng. 15 P. Tạ Quang Bửu,21.004705,105.847778,"noodle, vietnamese",,,,,,manual,2026-04-19T15:06:03.132176
+74,,Cơm đảo,Hẻm 30/18/3 P. Tạ Quang Bửu,21.006996,105.845811,vietnamese,,,,,,manual,2026-04-19T15:11:02.778146
+75,,Xôi - Bánh Mì,56-24 Ng. 40 P. Tạ Quang Bửu,21.003875,105.846899,"sticky_rice, sandwich, vietnamese",,,,,,manual,2026-04-19T15:18:32.833501
+76,,Bún cá Anh Sơn quán,"17 P. Tạ Quang Bửu, Bách Khoa, Bạch Mai, Hà Nội",21.003743089256766,105.84767907857352,"noodle, vietnamese",,,,,,manual,2026-04-19T15:21:24.397697
+77,,Bún Cá Cô Minh,"3 Ngh. 40/2 P. Tạ Quang Bửu, Bách Khoa, Bạch Mai, Hà Nội",21.004095526140713,105.84654886274838,"noodle, vietnamese",,,,,,manual,2026-04-19T15:23:26.046382
+78,,Busan Yori,"147 Trần Đại Nghĩa, Đồng Tâm, Bạch Mai, Hà Nội",21.001621485008144,105.84523850366196,"korean, rice, noodle",,,,,,manual,2026-04-19T15:26:01.322105
+79,,Bánh Mỳ Hội An,"Trần Đại Nghĩa, Bạch Mai, Hà Nội, Việt Nam",21.001759218136485, 105.84508887961603,"sandwich, vietnamese",,,,,,manual,2026-04-19T15:28:47.499364
+80,,YaYa chicken,"18 Trần Đại Nghĩa, Đồng Tâm, Bạch Mai, Hà Nội",21.002670178974927, 105.84452421273656,"chicken, fast_food",,,,,,manual,2026-04-19T15:54:58.144536
+81,,Phở gà Thuỷ Béo,"137 Trần Đại Nghĩa, Bách Khoa, Bạch Mai, Hà Nội",21.00192439170305, 105.84507523503105,"pho, sticky_rice, vietnamese",,,,,,manual,2026-04-19T16:25:35.857558
+82,,Bánh Mì Tuấn Mai,"K3B P. Tạ Quang Bửu, Bách Khoa, Bạch Mai, Hà Nội",21.0009834897605, 105.84958408102916,"sandwich, vietnamese",,,,,,manual,2026-04-19T16:34:52.170176
+83,,Cơm Osechi,"2 156 Phó Phương Liệt, Phương Liệt, Hà Nội 10000",20.996898597439923, 105.83909459400306,"rice, japanese",,,,,,manual,2026-04-19T19:30:54.103070
+84,,Lotteria Trần Đại Nghĩa,"138 P. Lê Thanh Nghị, Bách Khoa, Bạch Mai, Hà Nội",21.001978306569658, 105.8452066106104,"fast_food, american",,,,,,manual,2026-04-19T19:32:15.301982
+85,,Cơm thố BÁCH KHOA,"157 Trần Đại Nghĩa, Đồng Tâm, Bạch Mai, Hà Nội",21.001210513649003, 105.84540685654058,"rice, vietnamese",,,,,,manual,2026-04-19T19:33:25.368436
+86,,Mỳ Chua Cay Bách Khoa,"1 Ng. 27 P.Tạ Quang Bửu, Bách Khoa, Bạch Mai, Hà Nội",21.00229978334895, 105.84904635040756,"noodle, vietnamese",,,,,,manual,2026-04-19T19:36:39.997498
+87,,Cơm tấm mẹ ù chính hiệu,"khu tập thể k9, P. Nguyễn Hiền, Bách Khoa, Bạch Mai, Hà Nội",21.000884350245645, 105.84722229742769,"vietnamese, rice",,,,,,manual,2026-04-19T19:40:47.982213
+88,,Quán ba con - Bún ốc bún riêu,"101 Đ. Nguyễn Hiền, Khu tập thể Bách Khoa, Bạch Mai, Hà Nội",21.00087141435133, 105.8471465222639,"vietnamese, noodle",,,,,,manual,2026-04-19T19:42:22.279455
+89,,Mỳ cay sasin,"119A Trần Đại Nghĩa, Bách Khoa, Bạch Mai, Hà Nội",21.002413675489414, 105.84487439467893,"korean, noodle",,,,,,manual,2026-04-19T19:47:01.335361
+90,,Bún Chả Ba Cô,"5 Ng. 27 P.Tạ Quang Bửu, Khu tập thể Bách Khoa, Bạch Mai, Hà Nội",21.00245792517229, 105.84914237234604,"vietnamese, noodle",,,,,,manual,2026-04-19T20:06:37.651381
+91,,Bánh mì - Kimbap,108 Ng. 106 P. Lê Thanh Nghị,21.001974126963745, 105.84602537088297,"sandwich, vietnamese, korean, noodle",,,,,,manual,2026-04-19T20:09:23.929839
+92,,BÚN CÁ CÔ TUYẾT,"117 Trần Đại Nghĩa, Bách Khoa, Bạch Mai, Hà Nội",21.002630619473845, 105.84487624003228,"noodle, vietnamese",,,,,,manual,2026-04-19T20:15:36.878795

@@ -53,3 +53,9 @@ Add this URL to the `server.allowedHosts` array in your Vite configuration file:
       ]
     }
   })
+
+## Future updates
+- Improve UI/UX of chat feature
+- Extend database
+- Improve restaurant scraper
+- Implement review-updater
